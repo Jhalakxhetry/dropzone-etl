@@ -1,0 +1,7 @@
+order_id,order_date,customer_name,customer_city,product_name,category,quantity,unit_price
+1001, 2026-01-03, Asha Rai, Kathmandu, Notebook, Stationary, 10, 50.00
+1002, 2026-01-03, Binod Shrestha, Pokhara, Pen Pack, Stationary, 5, 120.00
+1003, 2026-01-04, Asha Rai, Kathmandu, Desk Lamp, Home, 1 , 1500.00
+1004, 2026-01-05, Sita Gurung, Biratnagar, Notebook, Stationary, 20, 50.00
+1005, 2026-01-05, Binod Shrestha, Pokhara, Backpack, Bags, 2, 2200.00
+1006, 2026-01-06, Sita Gurung, Biratnagar, Desk Lamp, Home, 1, 1500.00
