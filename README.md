@@ -3,7 +3,7 @@ Watch me build it live: [Youtube video] (https://youtube.com/playlist?list=PLF1T
 
 A small ETL pipeline. CSV sales files are dropped into a folder, validated, loaded into PostgreSQL staging, and modeled into a star schema (one fact table and three dimension tables).
 
-Built live on YouTube as a learning project, with an AI assistant as a guide. I wrote, ran and debugged the code myself.
+Built live on YouTube as a learning project.
 
 ## How it works
 
